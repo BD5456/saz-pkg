@@ -7,7 +7,7 @@ bytes to a separate directory. It does not launch or patch the game, read game
 memory, contact a server, or need a separate key file. A self-contained Windows
 x64 executable is published on the [Releases](../../releases) page.
 
-[中文说明](README.zh-CN.md) · [Format notes](FORMAT.md) · [Validation summary](VALIDATION.md) · [MIT License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[中文说明](README.zh-CN.md) · [Format notes](FORMAT.md) · [Validation summary](VALIDATION.md) · [MIT License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Acknowledgements](ACKNOWLEDGEMENTS.md)
 
 ## Features
 
@@ -134,3 +134,6 @@ and trademarks remain with their respective rights holders.
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) records the .NET notice,
 SNOW 2.0 / AES algorithm background, and the scope of the format work. No
 third-party source implementation is bundled.
+[ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md) lists the wider set of contributors,
+algorithm designers, standards, tools, and community projects credited by this
+work.

@@ -19,7 +19,7 @@ try {
         -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true `
         -p:EnableCompressionInSingleFile=true -o $output --nologo -v minimal
     if ($LASTEXITCODE -ne 0) { throw 'Publish failed.' }
-    foreach ($file in @('README.md','README.zh-CN.md','FORMAT.md','LICENSE','NOTICE','global.json','VALIDATION.md')) {
+    foreach ($file in @('README.md','README.zh-CN.md','FORMAT.md','LICENSE','NOTICE','THIRD_PARTY_NOTICES.md','global.json','VALIDATION.md')) {
         Copy-Item -LiteralPath (Join-Path $root $file) -Destination (Join-Path $output $file) -Force
     }
     foreach ($dir in @('src\SazPkg','scripts','tests','licenses')) {

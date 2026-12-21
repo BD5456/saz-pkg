@@ -7,7 +7,7 @@ bytes to a separate directory. It does not launch or patch the game, read game
 memory, contact a server, or need a separate key file. A self-contained Windows
 x64 executable is published on the [Releases](../../releases) page.
 
-[中文说明](README.zh-CN.md) · [Format notes](FORMAT.md) · [Validation summary](VALIDATION.md) · [MIT License](LICENSE)
+[中文说明](README.zh-CN.md) · [Format notes](FORMAT.md) · [Validation summary](VALIDATION.md) · [MIT License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ## Features
 
@@ -130,3 +130,7 @@ Original source is released under the [MIT License](LICENSE). The ZIP release
 also contains the .NET runtime license and third-party notices under
 `licenses/`. This license covers the software, not game resources: SAZ assets
 and trademarks remain with their respective rights holders.
+
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) records the .NET notice,
+SNOW 2.0 / AES algorithm background, and the scope of the format work. No
+third-party source implementation is bundled.

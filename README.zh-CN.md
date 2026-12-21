@@ -4,7 +4,7 @@
 
 无需 Python、游戏 EXE、在线服务或额外密钥。运行时已经打包。工具只读 `.pkg`，不启动游戏、不访问游戏进程、不改游戏文件，也不修改反作弊或系统设置。
 
-[English README](README.md) · [格式说明](FORMAT.md) · [验证摘要](VALIDATION.md) · [MIT 许可](LICENSE)
+[English README](README.md) · [格式说明](FORMAT.md) · [验证摘要](VALIDATION.md) · [MIT 许可](LICENSE) · [第三方致谢与许可](THIRD_PARTY_NOTICES.md)
 
 ## 最快使用
 
@@ -83,4 +83,4 @@ python -X utf8 -B .\tests\test_tool.py --exe .\dist\SAZ-PKG-1.0.0-win-x64\SAZ-PK
 
 ## 许可与边界
 
-工具原创代码：MIT，见 [LICENSE](LICENSE)。随附 .NET 运行时的许可和第三方声明在发行包的 `licenses` 目录。游戏素材不随工具发布，素材使用和再分发须遵守各自许可；工具开源不代表游戏素材开源。本工具用于你合法持有的游戏副本与互操作性、mod 制作和研究。
+工具原创代码：MIT，见 [LICENSE](LICENSE)。随附 .NET 运行时的许可和第三方声明在发行包的 `licenses` 目录。算法背景、致谢与来源范围见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)：本工具没有打包第三方 SNOW/AES 实现代码，SNOW 2.0 仅作为公开算法设计背景署名。游戏素材不随工具发布，素材使用和再分发须遵守各自许可；工具开源不代表游戏素材开源。本工具用于你合法持有的游戏副本与互操作性、mod 制作和研究。

@@ -1,0 +1,10 @@
+SAZ-PKG
+========
+
+Original source code: Copyright (c) 2026 SAZ-PKG contributors, MIT License.
+
+The license applies to the original source code, not to game assets. SAZ game
+resources and trademarks remain with their respective rights holders.
+
+The self-contained Windows release bundles .NET runtime components under their
+own licenses. Their notices are included under `licenses/`.
